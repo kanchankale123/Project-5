@@ -120,3 +120,17 @@
 # META   "language": "sparksql",
 # META   "language_group": "synapse_pyspark"
 # META }
+
+# CELL ********************
+
+# MAGIC %%sql
+# MAGIC UPDATE dbo.sales 
+# MAGIC set UnitPrice = UnitPrice * 5
+# MAGIC WHERE Item = "Mountain-100 Black, 48";
+
+# METADATA ********************
+
+# META {
+# META   "language": "sparksql",
+# META   "language_group": "synapse_pyspark"
+# META }
