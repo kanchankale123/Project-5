@@ -1,0 +1,112 @@
+{
+  "schema_version": 93,
+  "flavor": "RTDashboard_Regular",
+  "changeDetection": {
+    "kind": "liveUpdates",
+    "minRefreshRate": "30s",
+    "fallbackRefreshRate": "1m",
+    "minRefreshRate_V2": "30s",
+    "minRefreshRate_V3": "30s"
+  },
+  "tiles": [
+    {
+      "id": "e509d69a-7ed6-4ab7-a741-bdd286c4529a",
+      "title": "BikesByStreet",
+      "visualType": "column",
+      "pageId": "ab0d4eac-6c8f-4d67-b3dc-5e65b8e14fb9",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "width": 12,
+        "height": 7
+      },
+      "queryRef": {
+        "kind": "query",
+        "queryId": "fdedb20b-b462-44b8-adf5-ab25e485210f"
+      },
+      "visualOptions": {
+        "multipleYAxes": {
+          "base": {
+            "id": "-1",
+            "label": "",
+            "columns": [],
+            "yAxisMaximumValue": null,
+            "yAxisMinimumValue": null,
+            "yAxisScale": "linear",
+            "horizontalLines": []
+          },
+          "additional": [],
+          "showMultiplePanels": false
+        },
+        "seriesColors": {},
+        "hideLegend": false,
+        "legendLocation": "bottom",
+        "xColumnTitle": "",
+        "xColumn": "Street",
+        "yColumns": [
+          "SUM_No_Bikes"
+        ],
+        "seriesColumns": null,
+        "xAxisScale": "linear",
+        "verticalLine": "",
+        "crossFilter": [],
+        "crossFilterDisabled": false,
+        "drillthroughDisabled": false,
+        "forceAxisTicks": false,
+        "drillthrough": [],
+        "selectedDataOnLoad": {
+          "all": true,
+          "limit": 10
+        }
+      }
+    }
+  ],
+  "baseQueries": [],
+  "parameters": [
+    {
+      "kind": "duration",
+      "id": "22c91df4-266d-4aa5-af40-b092a7fdbba3",
+      "displayName": "Time range",
+      "description": "",
+      "beginVariableName": "_startTime",
+      "endVariableName": "_endTime",
+      "defaultValue": {
+        "kind": "dynamic",
+        "count": 1,
+        "unit": "hours"
+      },
+      "showOnPages": {
+        "kind": "all"
+      }
+    }
+  ],
+  "dataSources": [
+    {
+      "id": "c32203a1-cf87-4f6a-8af0-5b38924ffee4",
+      "kind": "kusto-trident",
+      "name": "eventstore5dec",
+      "clusterUri": "",
+      "databaseArtifactId": "7cbf659d-a3ec-4a1f-baaa-ea9eef540af9",
+      "database": "ef540af9-ea9e-baaa-4a1f-a3ec7cbf659d",
+      "workspace": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "pages": [
+    {
+      "name": "Page 1",
+      "id": "ab0d4eac-6c8f-4d67-b3dc-5e65b8e14fb9"
+    }
+  ],
+  "queries": [
+    {
+      "dataSource": {
+        "kind": "inline",
+        "dataSourceId": "c32203a1-cf87-4f6a-8af0-5b38924ffee4"
+      },
+      "text": "bikesbystreet\n|project Street,SUM_No_Bikes\n|sort  by SUM_No_Bikes desc \n",
+      "id": "fdedb20b-b462-44b8-adf5-ab25e485210f",
+      "usedVariables": []
+    }
+  ],
+  "embeddedApps": []
+}

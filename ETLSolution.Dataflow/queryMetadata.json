@@ -1,0 +1,34 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "ETLSolution",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "orders": {
+      "queryId": "11d44c67-14ba-4f46-b500-3c0518cb247a",
+      "queryName": "orders",
+      "loadEnabled": false
+    },
+    "orders_DataDestination": {
+      "queryId": "7d2adeba-15bd-4b62-8219-b0646aa181e1",
+      "queryName": "orders_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "https://raw.githubusercontent.com/MicrosoftLearning/dp-data/main/orders.csv",
+      "kind": "Web",
+      "connectionId": "{\"ClusterId\":\"012c2145-3b33-4009-8884-fbba520cbd09\",\"DatasourceId\":\"22cf73fe-2f83-41d5-a1c3-f706952833f9\"}"
+    },
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"012c2145-3b33-4009-8884-fbba520cbd09\",\"DatasourceId\":\"ba56aac7-91dc-436e-a21d-ceb2769b54bb\"}"
+    }
+  ]
+}

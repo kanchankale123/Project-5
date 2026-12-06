@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "TransformandLoad"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "57322be7-d4fd-9835-4628-34dc17c36d43"
+  }
+}

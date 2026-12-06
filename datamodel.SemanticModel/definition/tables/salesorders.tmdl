@@ -1,0 +1,99 @@
+table salesorders
+	lineageTag: fb4a6d1b-a562-498a-82b8-14b835172b98
+	sourceLineageTag: [dbo].[salesorders]
+
+	column SalesOrderNumber
+		dataType: string
+		lineageTag: f42a91af-f4ff-4ae6-a926-3c69b665ded6
+		sourceLineageTag: SalesOrderNumber
+		summarizeBy: none
+		sourceColumn: SalesOrderNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalesOrderLineNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: 305d3275-0593-4098-8758-58035de30710
+		sourceLineageTag: SalesOrderLineNumber
+		summarizeBy: sum
+		sourceColumn: SalesOrderLineNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrderDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: a383e4fa-b366-4fe5-b93a-2181a8e1c058
+		sourceLineageTag: OrderDate
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerName
+		dataType: string
+		lineageTag: 051b1841-7a8a-4299-b4e1-d2f66e8aee12
+		sourceLineageTag: CustomerName
+		summarizeBy: none
+		sourceColumn: CustomerName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Email
+		dataType: string
+		lineageTag: e5be4ca2-6419-4da0-b815-9ec86f060fff
+		sourceLineageTag: Email
+		summarizeBy: none
+		sourceColumn: Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column Item
+		dataType: string
+		lineageTag: a493d473-f024-4437-b62e-b69266c9d6b9
+		sourceLineageTag: Item
+		summarizeBy: none
+		sourceColumn: Item
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: 330bc85b-3fe5-451a-84a7-a920c8698546
+		sourceLineageTag: Quantity
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column UnitPricer
+		dataType: double
+		lineageTag: 28b68c00-6164-4d85-9ad9-e5401dc70721
+		sourceLineageTag: UnitPricer
+		summarizeBy: sum
+		sourceColumn: UnitPricer
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Tax
+		dataType: double
+		lineageTag: 0e8a4bfc-ad92-4a97-9468-f97f1fb7c003
+		sourceLineageTag: Tax
+		summarizeBy: sum
+		sourceColumn: Tax
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition salesorders = entity
+		mode: directLake
+		source
+			entityName: salesorders
+			schemaName: dbo
+			expressionSource: 'DirectLake - lake28nov'
+

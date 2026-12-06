@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Warehouse",
+    "displayName": "relationalstore",
+    "description": ""
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1777e46b-fac3-a30d-4cc8-a62451bba4f3"
+  }
+}

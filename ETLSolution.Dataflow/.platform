@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "ETLSolution"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9d7ae887-df97-b140-40aa-38ab8f4e696b"
+  }
+}

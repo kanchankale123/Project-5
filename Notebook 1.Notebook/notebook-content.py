@@ -8,37 +8,101 @@
 # META   },
 # META   "dependencies": {
 # META     "lakehouse": {
-# META       "default_lakehouse": "d0c95dd0-20a9-4a80-b35f-b643140a1546",
-# META       "default_lakehouse_name": "samplelake28nov",
-# META       "default_lakehouse_workspace_id": "6e01d53b-9800-49f7-ab53-b919a265cd00",
+# META       "default_lakehouse": "011d2035-3647-48a4-a302-58dd166b6ba3",
+# META       "default_lakehouse_name": "lake28nov",
+# META       "default_lakehouse_workspace_id": "b0d38060-fb16-4da4-843a-4313f8f15f4e",
 # META       "known_lakehouses": [
 # META         {
-# META           "id": "d0c95dd0-20a9-4a80-b35f-b643140a1546"
+# META           "id": "011d2035-3647-48a4-a302-58dd166b6ba3"
 # META         }
 # META       ]
 # META     }
 # META   }
 # META }
 
-# MARKDOWN ********************
-
-# # Sales Analysis Demo
-
 # CELL ********************
 
-sales = [
-    {"region":"India","amount":1000},
-    {"region":"US","amount":2000},
-    {"region":"Europe","amount":1500}
-]
+# Welcome to your new notebook
+# Type here in the cell editor to add code!
 
-total = sum(x["amount"] for x in sales)
-
-print(f"Total Sales = {total}")
 
 # METADATA ********************
 
 # META {
 # META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
+
+# CELL ********************
+
+# MAGIC %%sql
+# MAGIC DESCRIBE HISTORY dbo.sales
+
+# METADATA ********************
+
+# META {
+# META   "language": "sparksql",
+# META   "language_group": "synapse_pyspark"
+# META }
+
+# CELL ********************
+
+# MAGIC %%sql
+# MAGIC SELECT * FROM dbo.sales version as of 2
+
+# METADATA ********************
+
+# META {
+# META   "language": "sparksql",
+# META   "language_group": "synapse_pyspark"
+# META }
+
+# CELL ********************
+
+# MAGIC %%sql
+# MAGIC UPDATE dbo.sales 
+# MAGIC set UnitPrice = UnitPrice * 2
+# MAGIC WHERE Item = "Mountain-100 Black, 48";
+
+# METADATA ********************
+
+# META {
+# META   "language": "sparksql",
+# META   "language_group": "synapse_pyspark"
+# META }
+
+# CELL ********************
+
+# MAGIC %%sql
+# MAGIC SELECT * FROM dbo.sales
+
+# METADATA ********************
+
+# META {
+# META   "language": "sparksql",
+# META   "language_group": "synapse_pyspark"
+# META }
+
+# CELL ********************
+
+# MAGIC %%sql
+# MAGIC DESCRIBE HISTORY dbo.sales
+
+# METADATA ********************
+
+# META {
+# META   "language": "sparksql",
+# META   "language_group": "synapse_pyspark"
+# META }
+
+# CELL ********************
+
+# MAGIC %%sql
+# MAGIC SELECT * FROM dbo.sales version as of 5
+
+# METADATA ********************
+
+# META {
+# META   "language": "sparksql",
 # META   "language_group": "synapse_pyspark"
 # META }

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Eventstream",
+    "displayName": "BikeSample"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d9ed45cf-000b-a1cf-4751-769e82762fb8"
+  }
+}
