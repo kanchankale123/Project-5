@@ -1,11 +1,11 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
   "metadata": {
-    "type": "Lakehouse",
-    "displayName": "lake28nov"
+    "type": "DataPipeline",
+    "displayName": "Workflow8dec"
   },
   "config": {
     "version": "2.0",
-    "logicalId": "166b6ba3-58dd-a302-48a4-3647011d2035"
+    "logicalId": "80274287-0fa2-84e6-41f2-c4d97aa226a2"
   }
 }

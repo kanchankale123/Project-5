@@ -1,12 +1,12 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
   "metadata": {
-    "type": "Notebook",
-    "displayName": "Notebook 1",
-    "description": "New notebook"
+    "type": "Warehouse",
+    "displayName": "TableStorage",
+    "description": ""
   },
   "config": {
     "version": "2.0",
-    "logicalId": "27d25823-8178-b496-450b-c5bc54ad63f5"
+    "logicalId": "646d017e-566d-af5e-4384-901fd118f179"
   }
 }
