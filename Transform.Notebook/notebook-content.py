@@ -84,3 +84,17 @@ print("Transformed data loaded into table")
 # META   "language": "python",
 # META   "language_group": "synapse_pyspark"
 # META }
+
+# CELL ********************
+
+# MAGIC %%sql
+# MAGIC UPDATE dbo.Newsales
+# MAGIC set UnitPrice = UnitPrice * 2
+# MAGIC where Item = "Mountain-100 Silver, 44"
+
+# METADATA ********************
+
+# META {
+# META   "language": "sparksql",
+# META   "language_group": "synapse_pyspark"
+# META }
